@@ -1,1 +1,41 @@
-Welcome to the IAProfEPT-plataforma wiki!
+# 🧠 Wiki Científica & Técnica — Plataforma IAprofEPT
+> **Documentação Oficial do Produto Educacional (PTT4 / CAPES)**  
+> **Tese de Doutorado em Educação Matemática** — PPGEM / UFJF  
+> **Doutorando:** Maycon Luiz Amaral Magalhães  
+> **Engenharia de Software:** Shayene Figueredo & Samuel Amorim  
+> **Orientador:** Prof. Dr. Eduardo Barrére | **Coorientador:** Prof. Dr. Manuel José Cabral dos Santos Reis  
+> **Repositório Oficial:** [IAProfEPT-plataforma](https://github.com/ShayeneFigueredo/IAProfEPT-plataforma)
+
+---
+
+## 🏛️ 1. Registros de Decisões Arquiteturais e Pedagógicas (ADRs)
+Documentos formais que fundamentam as escolhas técnicas do software à luz da pesquisa acadêmica de doutorado:
+
+- 📄 [ADR-001: Proibição de Caixas de Prompt em Branco e Adoção da Engenharia de Prompts Oculta](ADR_001_ENGENHARIA_PROMPT_OCULTA_SEM_PROMPT_EM_BRANCO)
+- 📄 [ADR-002: Princípio da Autoridade Docente Insubstituível e Banner Obrigatório de Validação Ética](ADR_002_PRINCIPIO_AUTORIDADE_DOCENTE_E_VALIDACAO_ETICA)
+- 📄 [ADR-003: Arquitetura de IA Dupla (Groq LLaMA 3.3 vs Google Gemini 1.5) e Protocolo Experimental do Teste A/B](ADR_003_ARQUITETURA_IA_DUPLA_E_PROTOCOLO_TESTE_AB)
+- 📄 [ADR-004: Implementação do Design System Institucional: Tokens Visuais, Tipografia Oficial, Grid Responsivo e Acessibilidade WCAG AA](ADR_004_DESIGN_SYSTEM_TOKENS_E_ESTILOS_GLOBAIS)
+- 📄 [ADR-005: Fluxo de Autenticação, Cadastro Institucional da RFEPCT e Onboarding Pedagógico dos 5 Ambientes](ADR_005_AUTENTICACAO_ONBOARDING_ACOLHIMENTO_DOCENTE_RFEPCT)
+
+---
+
+## 🗺️ 2. Matrizes Curriculares e Pedagógicas
+- 📐 [Matriz de Alinhamento Curricular: Matemática x EPT x BNCC](MATRIZ_CURRICULAR_BNCC_CNCT_EPT)
+- 📊 [Estrutura de Tarefas e Backlog do Jira Cloud (Fases 1 a 5)](ESTRUTURA_TASKS_JIRA)
+
+---
+
+## 📖 3. Diário de Bordo do Desenvolvimento Tecnológico
+- 🚀 [Diário de Bordo — Fase 1 (MVP Front-end dos 5 Ambientes)](DIARIO_DE_BORDO_FASE1_MVP)
+- 📋 [Diretrizes de Documentação e Rastreabilidade para IAs](DIRETRIZES_DOCUMENTACAO_IA)
+
+---
+
+## 📅 4. Cronograma Geral das Fases da Tese (22/09 a 15/12/2026)
+| Fase | Período | Foco Principal | Status |
+|---|---|---|---|
+| **Fase 1** | 22/09 a 05/10/2026 | Arquitetura, Design System & MVP Front-end dos 5 Ambientes | **Concluído** |
+| **Fase 2** | 06/10 a 19/10/2026 | Engenharia de Prompts Ocultos, Backend IA Dupla & Prof. mAIcon | Planejado |
+| **Fase 3** | 20/10 a 20/11/2026 | Deploy Piloto & Teste Comparativo A/B de 30 Dias na RFEPCT | Planejado |
+| **Fase 4** | 21/11 a 05/12/2026 | Consolidação Estatística & Relatório Técnico da Tese | Planejado |
+| **Fase 5** | 06/12 a 15/12/2026 | Homologação Final & Deploy nos Servidores da UFJF | Planejado |
